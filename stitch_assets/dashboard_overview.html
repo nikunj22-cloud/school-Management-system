@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Arimo:wght@400;500;700&amp;family=Dm+Sans:wght@400;500;700&amp;family=Inter:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">tailwind.config = {darkMode: "class", theme: {extend: {colors: {"surface-bright": "#fff8f7", "primary-fixed": "#ffd9dd", "on-secondary": "#ffffff", "on-secondary-fixed": "#400012", "on-primary-fixed-variant": "#910034", "error-container": "#ffdad6", "surface-container": "#ffe9ea", "surface-tint": "#bd0146", "on-primary-container": "#fff9f9", surface: "#fff8f7", error: "#ba1a1a", "on-tertiary-fixed": "#002113", outline: "#8f6f72", "on-surface": "#271719", "secondary-container": "#fe8397", "outline-variant": "#e3bdc1", "tertiary-fixed": "#74fbba", "inverse-on-surface": "#ffeced", "primary-container": "#db275a", "on-error-container": "#93000a", "surface-container-highest": "#f9dcde", "surface-container-high": "#ffe1e3", "on-error": "#ffffff", "tertiary-container": "#008457", "surface-container-lowest": "#ffffff", "tertiary-fixed-dim": "#55dea0", secondary: "#a13b4f", "surface-dim": "#f0d3d5", "on-surface-variant": "#5a4043", "on-tertiary": "#ffffff", "on-tertiary-fixed-variant": "#005234", "inverse-surface": "#3e2c2e", "inverse-primary": "#ffb2bc", "on-tertiary-container": "#edfff1", "on-primary-fixed": "#400012", primary: "#b60043", tertiary: "#006844", "primary-fixed-dim": "#ffb2bc", "secondary-fixed": "#ffd9dd", "on-secondary-fixed-variant": "#822339", "surface-variant": "#f9dcde", "on-background": "#271719", "on-primary": "#ffffff", "on-secondary-container": "#751930", "secondary-fixed-dim": "#ffb2bc", "surface-container-low": "#fff0f1", background: "#fff8f7"}, borderRadius: {DEFAULT: "0.125rem", lg: "0.25rem", xl: "0.5rem", full: "0.75rem"}, fontFamily: {headline: ["Arimo"], body: ["Dm Sans"], label: ["Inter"], display: "Arimo"}}}};</script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            line-height: 1;
+        }
+        body { font-family: 'Inter', sans-serif; }
+        h1, h2, h3, .headline { font-family: 'Manrope', sans-serif; }
+    </style>
+</head>
+<body class="bg-surface-container-low text-on-surface">
+<!-- SideNavBar Shell -->
+<aside class="h-screen w-72 fixed left-0 top-0 flex flex-col bg-[#edeeef] dark:bg-slate-900 border-none z-50 p-6 gap-2">
+<div class="mb-8 px-2">
+<h1 class="text-xl font-black text-slate-900 dark:text-white tracking-tighter">Academic Architect</h1>
+<p class="text-[10px] font-['Manrope'] font-bold tracking-tight uppercase text-slate-500 mt-1">Institutional Admin</p>
+</div>
+<nav class="flex-1 flex flex-col gap-2">
+<!-- Dashboard (Active) -->
+<a class="flex items-center gap-3 px-4 py-3 bg-white dark:bg-slate-800 text-[#1A56DB] shadow-sm rounded-lg font-bold transition-transform scale-95 active:scale-100" href="#">
+<span class="material-symbols-outlined" data-icon="dashboard">dashboard</span>
+<span class="font-['Manrope'] font-bold tracking-tight uppercase text-xs">Dashboard</span>
+</a>
+<!-- Student Management -->
+<a class="flex items-center gap-3 px-4 py-3 text-slate-500 dark:text-slate-400 hover:bg-slate-200/50 dark:hover:bg-slate-700/50 transition-all scale-95 active:scale-100" href="#">
+<span class="material-symbols-outlined" data-icon="group">group</span>
+<span class="font-['Manrope'] font-bold tracking-tight uppercase text-xs">Student Management</span>
+</a>
+<!-- Task Management -->
+<a class="flex items-center gap-3 px-4 py-3 text-slate-500 dark:text-slate-400 hover:bg-slate-200/50 dark:hover:bg-slate-700/50 transition-all scale-95 active:scale-100" href="#">
+<span class="material-symbols-outlined" data-icon="assignment_turned_in">assignment_turned_in</span>
+<span class="font-['Manrope'] font-bold tracking-tight uppercase text-xs">Task Management</span>
+</a>
+</nav>
+<div class="mt-auto pt-6 flex flex-col gap-2 border-t border-slate-200/50">
+<a class="flex items-center gap-3 px-4 py-3 text-slate-500 dark:text-slate-400 hover:bg-slate-200/50 transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+<span class="font-['Manrope'] font-bold tracking-tight uppercase text-xs">Settings</span>
+</a>
+<a class="flex items-center gap-3 px-4 py-3 text-slate-500 dark:text-slate-400 hover:bg-slate-200/50 transition-all" href="#">
+<span class="material-symbols-outlined" data-icon="help">help</span>
+<span class="font-['Manrope'] font-bold tracking-tight uppercase text-xs">Support</span>
+</a>
+<div class="mt-4 p-4 rounded-xl bg-surface-container-highest/50 flex items-center gap-3">
+<img alt="Admin User" class="w-10 h-10 rounded-lg object-cover" data-alt="Professional headshot of a mature administrator in a light-filled modern office, soft focus library background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD2gGOXmWwFctX9DmEM-dJn1lTavDCrG9vQgEIw_jDLOmMoC9NIE4DzbQG0lzfNr-RFt0PjeQKcKHj0eEH1qEmJgbabDOYDT1hQRQgHMevGbpoCK5JXiRRLwNPewbXTRieIzJm2g9T2LkTcGmV7OUsLbXYuuaMtKF2k2B71p34zzMMGn2tcVnKgVkSfGYwrCE06nyRKN_27QPjLE-8ERGuf32dd_EsrfclRdzgEO1oNeb0Ta5t2Q7GxibUvQ7ETBkSjmrGWfhxb_eE"/>
+<div>
+<p class="text-xs font-bold text-on-surface">Admin User</p>
+<p class="text-[10px] text-on-surface-variant">Admin</p>
+</div>
+</div>
+</div>
+</aside>
+<!-- TopAppBar Shell -->
+<header class="fixed top-0 right-0 left-72 h-16 z-40 bg-white/80 dark:bg-slate-900/80 backdrop-blur-md flex items-center justify-between px-8 w-full shadow-[0px_12px_32px_rgba(25,28,29,0.04)]">
+<div class="flex items-center gap-6 flex-1">
+<div class="relative w-full max-w-md">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-on-surface-variant text-sm" data-icon="search">search</span>
+<input class="w-full pl-10 pr-4 py-2 bg-surface-container-highest border-none rounded-lg text-sm focus:ring-1 focus:ring-primary transition-all" placeholder="Search students, tasks, or reports..." type="text"/>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<button class="p-2 text-on-surface-variant hover:text-primary transition-all">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+</button>
+<button class="p-2 text-on-surface-variant hover:text-primary transition-all">
+<span class="material-symbols-outlined" data-icon="apps">apps</span>
+</button>
+<div class="h-8 w-[1px] bg-outline-variant/20 mx-2"></div>
+<button class="px-4 py-2 bg-gradient-to-br from-primary to-primary-container text-white text-sm font-semibold rounded-md shadow-sm hover:opacity-90 transition-all flex items-center gap-2">
+<span class="material-symbols-outlined text-sm" data-icon="add">add</span>
+                Create New
+            </button>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="pl-72 pt-16 min-h-screen">
+<div class="p-8 max-w-[1400px] mx-auto">
+<!-- Welcome Header -->
+<div class="mb-10">
+<h2 class="text-3xl font-extrabold text-on-surface tracking-tight mb-1 headline">Institutional Dashboard</h2>
+<p class="text-on-surface-variant font-medium">System overview for Academic Architect Central Hub.</p>
+</div>
+<!-- Bento Grid Section -->
+<div class="grid grid-cols-12 gap-6 mb-8">
+<!-- KPI Card: Total Students -->
+<div class="col-span-12 md:col-span-4 bg-surface-container-lowest p-6 rounded-xl shadow-[0px_12px_32px_rgba(25,28,29,0.04)] flex flex-col justify-between group">
+<div class="flex items-start justify-between">
+<div>
+<p class="text-xs font-bold text-on-surface-variant uppercase tracking-widest mb-1">Total Students</p>
+<h3 class="text-4xl font-black text-on-surface tracking-tighter">2,842</h3>
+</div>
+<div class="p-3 bg-primary-fixed rounded-xl text-primary group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined" data-icon="school" style="font-variation-settings: 'FILL' 1;">school</span>
+</div>
+</div>
+<div class="mt-6 flex items-center gap-2">
+<span class="flex items-center text-xs font-bold text-primary bg-primary-fixed/30 px-2 py-0.5 rounded-full">
+<span class="material-symbols-outlined text-xs mr-1" data-icon="trending_up">trending_up</span> 
+                            +12%
+                        </span>
+<span class="text-[11px] text-on-surface-variant font-medium">from last semester</span>
+</div>
+</div>
+<!-- KPI Card: Pending Tasks -->
+<div class="col-span-12 md:col-span-4 bg-surface-container-lowest p-6 rounded-xl shadow-[0px_12px_32px_rgba(25,28,29,0.04)] flex flex-col justify-between group">
+<div class="flex items-start justify-between">
+<div>
+<p class="text-xs font-bold text-on-surface-variant uppercase tracking-widest mb-1">Pending Tasks</p>
+<h3 class="text-4xl font-black text-on-surface tracking-tighter">48</h3>
+</div>
+<div class="p-3 bg-tertiary-fixed rounded-xl text-tertiary group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined" data-icon="task_alt" style="font-variation-settings: 'FILL' 1;">task_alt</span>
+</div>
+</div>
+<div class="mt-6 flex items-center gap-2">
+<span class="flex items-center text-xs font-bold text-tertiary bg-tertiary-fixed/30 px-2 py-0.5 rounded-full">
+<span class="material-symbols-outlined text-xs mr-1" data-icon="priority_high">priority_high</span> 
+                            12 Critical
+                        </span>
+<span class="text-[11px] text-on-surface-variant font-medium">Requires immediate action</span>
+</div>
+</div>
+<!-- Secondary KPI Card: Active Sessions -->
+<div class="col-span-12 md:col-span-4 bg-primary text-white p-6 rounded-xl shadow-[0px_12px_32px_rgba(25,28,29,0.08)] flex flex-col justify-between overflow-hidden relative">
+<div class="relative z-10">
+<p class="text-xs font-bold text-primary-fixed/80 uppercase tracking-widest mb-1">Live Faculty</p>
+<h3 class="text-4xl font-black tracking-tighter">112</h3>
+<p class="mt-2 text-sm text-primary-fixed/90 font-medium">Instructors currently online</p>
+</div>
+<div class="absolute -right-6 -bottom-6 opacity-10">
+<span class="material-symbols-outlined text-[140px]" data-icon="lan">lan</span>
+</div>
+<div class="mt-4 relative z-10 flex -space-x-2">
+<img class="h-8 w-8 rounded-full border-2 border-primary object-cover" data-alt="Female teacher portrait, professional headshot on blue background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAtQ0bM9RxMeIVzTCItrJqzXyiVPlzytSRJWox-cBwHjQoGZ491FKp4lEAUfUVMwR8n_BQ2sjf0Qd4c6hpSp13xAmUmRI0RDvl1L8urkDUPJspETpdjfM05kFwP7e9H1swZxxzvSRxqjmJ_i1COFL-dogsPApM6H_3cNm6dn4SWxdG3z-IG-fRULqM_n2W97aG7LvJSS5z8oYhBb6cVglRIByzf_nBAHbFvKLrwuwQnFN3VGyLtTmDlsYDNR7GfdCkehg-e-CEJXoM"/>
+<img class="h-8 w-8 rounded-full border-2 border-primary object-cover" data-alt="Male professor portrait, smiling in library setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBfqhxcpzC3MVCIvGqnniT8GBTOONVKqKMgdIDctxDO4qlAwKX30anDKq25muN3TPs1xhvrrQTGbhfq3l7QW_mt-clNT3a2B2Qe3HogGkIVAr4wkZVRXX6vcatX5CzgZXspWoZWqjlNd_b5fSIQJe7O9OUSMCABGYhB7uf1TFBTMMKtnXJNzj4eJwyce9EuXBcG_p1eyLLEpp97Ld_Krnm8TbOvLQkATabAasPEoI3W3JAzHe5gmy3qBxhe0oqNEizphcTpOS9w5YY"/>
+<img class="h-8 w-8 rounded-full border-2 border-primary object-cover" data-alt="Academic researcher portrait, soft daylight in laboratory" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD3BYKVXYo2zhx6SMBIFf41rQBQVKkM9ilYH79luxJbq1vw7U_Prk5i-t7l6T38-2wGpnl7bFD85LBfKdYi67ekW_WEagr5Up-pKtnAbFf3kvPNWjoxLnp88QXMYpW-pCcuCCXcHrPmIAhhEZ5T-iTNz-9sGqo7ryRyX3Y0Ndm7yLpFal6fc7MPIrkWv2Q8R-eU-DYCMiDOYmqqzMqHDgZ9yqc4o6cpREbOnrZzEYDB_SVNfYuyQapgJbwHQM1exBdM8BjvTjhwpbk"/>
+<div class="h-8 w-8 rounded-full border-2 border-primary bg-primary-container flex items-center justify-center text-[10px] font-bold">+109</div>
+</div>
+</div>
+<!-- Asymmetric Activity Chart Placeholder -->
+<div class="col-span-12 lg:col-span-8 bg-surface-container-lowest p-8 rounded-xl shadow-[0px_12px_32px_rgba(25,28,29,0.04)]">
+<div class="flex items-center justify-between mb-8">
+<div>
+<h4 class="text-xl font-bold text-on-surface tracking-tight">Recent Activity</h4>
+<p class="text-sm text-on-surface-variant">System-wide enrollment &amp; task completion trends</p>
+</div>
+<select class="bg-surface-container border-none text-sm font-bold rounded-lg px-4 py-2 focus:ring-0">
+<option>Last 30 Days</option>
+<option>Last Quarter</option>
+</select>
+</div>
+<!-- Chart Simulation using Flexbox -->
+<div class="h-64 w-full flex items-end gap-4 px-4 pb-4 relative">
+<div class="absolute inset-0 border-b border-outline-variant/10 flex flex-col justify-between pointer-events-none">
+<div class="border-t border-outline-variant/10 w-full h-0"></div>
+<div class="border-t border-outline-variant/10 w-full h-0"></div>
+<div class="border-t border-outline-variant/10 w-full h-0"></div>
+</div>
+<div class="flex-1 bg-primary-fixed/40 rounded-t-lg relative group h-[40%] hover:bg-primary-fixed transition-colors">
+<div class="opacity-0 group-hover:opacity-100 absolute -top-8 left-1/2 -translate-x-1/2 bg-on-surface text-white text-[10px] py-1 px-2 rounded whitespace-nowrap">42 Enrolled</div>
+</div>
+<div class="flex-1 bg-primary-fixed/40 rounded-t-lg h-[65%] hover:bg-primary-fixed transition-colors"></div>
+<div class="flex-1 bg-primary rounded-t-lg h-[85%]"></div>
+<div class="flex-1 bg-primary-fixed/40 rounded-t-lg h-[55%] hover:bg-primary-fixed transition-colors"></div>
+<div class="flex-1 bg-primary-fixed/40 rounded-t-lg h-[75%] hover:bg-primary-fixed transition-colors"></div>
+<div class="flex-1 bg-primary-fixed/40 rounded-t-lg h-[60%] hover:bg-primary-fixed transition-colors"></div>
+<div class="flex-1 bg-primary-fixed/40 rounded-t-lg h-[90%] hover:bg-primary-fixed transition-colors"></div>
+</div>
+<div class="mt-6 flex justify-between px-4 text-[10px] font-bold text-on-surface-variant uppercase tracking-widest">
+<span>Week 1</span>
+<span>Week 2</span>
+<span>Week 3</span>
+<span>Week 4</span>
+</div>
+</div>
+<!-- Upcoming Deadlines Sidebar -->
+<div class="col-span-12 lg:col-span-4 bg-surface-container-lowest p-8 rounded-xl shadow-[0px_12px_32px_rgba(25,28,29,0.04)]">
+<div class="flex items-center justify-between mb-8">
+<h4 class="text-xl font-bold text-on-surface tracking-tight">Deadlines</h4>
+<span class="material-symbols-outlined text-on-surface-variant cursor-pointer" data-icon="more_vert">more_vert</span>
+</div>
+<div class="space-y-6">
+<!-- Deadline Item -->
+<div class="flex gap-4">
+<div class="flex flex-col items-center justify-center min-w-[50px] h-[60px] bg-error-container rounded-xl">
+<span class="text-[10px] font-black uppercase tracking-tighter text-on-error-container">OCT</span>
+<span class="text-xl font-black text-on-error-container">12</span>
+</div>
+<div class="flex-1">
+<h5 class="text-sm font-bold text-on-surface">Final Grade Submission</h5>
+<p class="text-xs text-on-surface-variant mt-0.5">Faculty Department A</p>
+<div class="mt-2 h-1.5 w-full bg-surface-container rounded-full overflow-hidden">
+<div class="h-full bg-error w-[85%] rounded-full"></div>
+</div>
+</div>
+</div>
+<!-- Deadline Item -->
+<div class="flex gap-4">
+<div class="flex flex-col items-center justify-center min-w-[50px] h-[60px] bg-secondary-fixed rounded-xl">
+<span class="text-[10px] font-black uppercase tracking-tighter text-on-secondary-fixed-variant">OCT</span>
+<span class="text-xl font-black text-on-secondary-fixed-variant">15</span>
+</div>
+<div class="flex-1">
+<h5 class="text-sm font-bold text-on-surface">Student Visa Renewal</h5>
+<p class="text-xs text-on-surface-variant mt-0.5">International Office</p>
+<div class="mt-2 h-1.5 w-full bg-surface-container rounded-full overflow-hidden">
+<div class="h-full bg-primary w-[30%] rounded-full"></div>
+</div>
+</div>
+</div>
+<!-- Deadline Item -->
+<div class="flex gap-4">
+<div class="flex flex-col items-center justify-center min-w-[50px] h-[60px] bg-surface-container rounded-xl">
+<span class="text-[10px] font-black uppercase tracking-tighter text-on-surface-variant">OCT</span>
+<span class="text-xl font-black text-on-surface-variant">21</span>
+</div>
+<div class="flex-1">
+<h5 class="text-sm font-bold text-on-surface">Annual Sports Meet</h5>
+<p class="text-xs text-on-surface-variant mt-0.5">Campus Logistics</p>
+</div>
+</div>
+</div>
+<button class="w-full mt-8 py-3 text-sm font-bold text-primary hover:bg-primary-fixed/30 rounded-lg transition-colors border border-dashed border-primary/20">
+                        View All Deadlines
+                    </button>
+</div>
+</div>
+<!-- Modern Table for Recent Enrollments -->
+<div class="bg-surface-container-lowest rounded-xl shadow-[0px_12px_32px_rgba(25,28,29,0.04)] overflow-hidden">
+<div class="p-8 border-b border-surface-container flex items-center justify-between">
+<div>
+<h4 class="text-xl font-bold text-on-surface tracking-tight">Recent Student Registrations</h4>
+<p class="text-sm text-on-surface-variant">Top enrollments across all departments this week</p>
+</div>
+<button class="flex items-center gap-2 px-4 py-2 bg-surface-container text-on-surface text-sm font-bold rounded-lg hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined text-sm" data-icon="filter_list">filter_list</span>
+                        Filter
+                    </button>
+</div>
+<div class="overflow-x-auto">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="bg-surface-container-low">
+<th class="px-8 py-4 font-['Inter'] text-[11px] font-bold uppercase tracking-[0.05em] text-on-surface-variant">Student</th>
+<th class="px-8 py-4 font-['Inter'] text-[11px] font-bold uppercase tracking-[0.05em] text-on-surface-variant">Course/Major</th>
+<th class="px-8 py-4 font-['Inter'] text-[11px] font-bold uppercase tracking-[0.05em] text-on-surface-variant">Status</th>
+<th class="px-8 py-4 font-['Inter'] text-[11px] font-bold uppercase tracking-[0.05em] text-on-surface-variant">Date Applied</th>
+<th class="px-8 py-4 font-['Inter'] text-[11px] font-bold uppercase tracking-[0.05em] text-on-surface-variant text-right">Action</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-surface-container">
+<tr class="hover:bg-primary-fixed/30 transition-colors">
+<td class="px-8 py-5">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full bg-primary-fixed flex items-center justify-center text-primary font-bold">AS</div>
+<div>
+<p class="text-sm font-bold text-on-surface">Adrian Sterling</p>
+<p class="text-[11px] text-on-surface-variant">adrian.s@edu.arch.com</p>
+</div>
+</div>
+</td>
+<td class="px-8 py-5">
+<p class="text-sm font-medium text-on-surface">M.Arch - Sustainable Design</p>
+</td>
+<td class="px-8 py-5">
+<span class="px-3 py-1 bg-primary-fixed text-on-primary-fixed text-[10px] font-bold rounded-full">ACTIVE</span>
+</td>
+<td class="px-8 py-5">
+<p class="text-sm text-on-surface-variant">Oct 08, 2023</p>
+</td>
+<td class="px-8 py-5 text-right">
+<button class="p-2 hover:bg-surface-container rounded-lg transition-colors">
+<span class="material-symbols-outlined text-on-surface-variant" data-icon="open_in_new">open_in_new</span>
+</button>
+</td>
+</tr>
+<tr class="hover:bg-primary-fixed/30 transition-colors">
+<td class="px-8 py-5">
+<div class="flex items-center gap-4">
+<img class="w-10 h-10 rounded-full object-cover" data-alt="Close-up portrait of a young female student with creative lighting and studio background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDg-fm5Hg7ZxeAfEd7yVnY_arVZhLNh5R3OzA4n6lNf5L3dw1akp-9Z-zzMZmsxdL2l-pZzj_cqXRB-ZS6T5mBLQWJIwU63h-77UCCXd1HrxTXiJcbWWipub43W9gUtcK6YMmxwZn_2IcBESlam0xS3J0fZlQcuqkXLpKHg-lGDOvjN9fcSenpQZ1DeLJdRJ1LzDGhHLxTWLjH4vma26GkToyieWaThiY9hv0jXynoVH-o-ku_eQegX0JPPshNYmBtysF0rUXhAL1U"/>
+<div>
+<p class="text-sm font-bold text-on-surface">Elena Rodriguez</p>
+<p class="text-[11px] text-on-surface-variant">elena.r@edu.arch.com</p>
+</div>
+</div>
+</td>
+<td class="px-8 py-5">
+<p class="text-sm font-medium text-on-surface">B.Sc - Structural Engineering</p>
+</td>
+<td class="px-8 py-5">
+<span class="px-3 py-1 bg-tertiary-fixed text-on-tertiary-fixed text-[10px] font-bold rounded-full">PENDING</span>
+</td>
+<td class="px-8 py-5">
+<p class="text-sm text-on-surface-variant">Oct 07, 2023</p>
+</td>
+<td class="px-8 py-5 text-right">
+<button class="p-2 hover:bg-surface-container rounded-lg transition-colors">
+<span class="material-symbols-outlined text-on-surface-variant" data-icon="open_in_new">open_in_new</span>
+</button>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="p-6 bg-surface-container-low text-center">
+<a class="text-sm font-bold text-primary hover:underline" href="#">See full enrollment history</a>
+</div>
+</div>
+</div>
+</main>
+</body></html>

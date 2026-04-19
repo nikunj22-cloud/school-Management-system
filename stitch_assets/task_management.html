@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Arimo:wght@400;500;700&amp;family=Dm+Sans:wght@400;500;700&amp;family=Inter:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">tailwind.config = {darkMode: "class", theme: {extend: {colors: {"surface-bright": "#fff8f7", "primary-fixed": "#ffd9dd", "on-secondary": "#ffffff", "on-secondary-fixed": "#400012", "on-primary-fixed-variant": "#910034", "error-container": "#ffdad6", "surface-container": "#ffe9ea", "surface-tint": "#bd0146", "on-primary-container": "#fff9f9", surface: "#fff8f7", error: "#ba1a1a", "on-tertiary-fixed": "#002113", outline: "#8f6f72", "on-surface": "#271719", "secondary-container": "#fe8397", "outline-variant": "#e3bdc1", "tertiary-fixed": "#74fbba", "inverse-on-surface": "#ffeced", "primary-container": "#db275a", "on-error-container": "#93000a", "surface-container-highest": "#f9dcde", "surface-container-high": "#ffe1e3", "on-error": "#ffffff", "tertiary-container": "#008457", "surface-container-lowest": "#ffffff", "tertiary-fixed-dim": "#55dea0", secondary: "#a13b4f", "surface-dim": "#f0d3d5", "on-surface-variant": "#5a4043", "on-tertiary": "#ffffff", "on-tertiary-fixed-variant": "#005234", "inverse-surface": "#3e2c2e", "inverse-primary": "#ffb2bc", "on-tertiary-container": "#edfff1", "on-primary-fixed": "#400012", primary: "#b60043", tertiary: "#006844", "primary-fixed-dim": "#ffb2bc", "secondary-fixed": "#ffd9dd", "on-secondary-fixed-variant": "#822339", "surface-variant": "#f9dcde", "on-background": "#271719", "on-primary": "#ffffff", "on-secondary-container": "#751930", "secondary-fixed-dim": "#ffb2bc", "surface-container-low": "#fff0f1", background: "#fff8f7"}, borderRadius: {DEFAULT: "0.125rem", lg: "0.25rem", xl: "0.5rem", full: "0.75rem"}, fontFamily: {headline: ["Arimo"], body: ["Dm Sans"], label: ["Inter"], display: "Arimo"}}}};</script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .btn-primary-gradient {
+            background: linear-gradient(135deg, #003fb1 0%, #1a56db 100%);
+        }
+        .glass-panel {
+            background: rgba(248, 249, 250, 0.8);
+            backdrop-filter: blur(16px);
+        }
+      </style>
+</head>
+<body class="bg-surface-container-low font-body text-on-surface">
+<!-- SideNavBar -->
+<aside class="h-screen w-72 fixed left-0 top-0 flex flex-col bg-[#edeeef] dark:bg-slate-900 border-none p-6 gap-2 z-50">
+<div class="mb-8">
+<span class="text-xl font-black text-slate-900 dark:text-white tracking-tighter uppercase font-headline">Academic Architect</span>
+<p class="text-[10px] font-headline font-bold tracking-tight uppercase text-slate-500 mt-1">Institutional Admin</p>
+</div>
+<nav class="flex flex-col gap-2 flex-grow">
+<a class="flex items-center gap-3 p-3 text-slate-500 dark:text-slate-400 hover:bg-slate-200/50 dark:hover:bg-slate-700/50 transition-colors scale-95 active:scale-100 transition-transform font-headline font-bold tracking-tight uppercase text-xs" href="#">
+<span class="material-symbols-outlined" data-icon="dashboard">dashboard</span>
+                Dashboard
+            </a>
+<a class="flex items-center gap-3 p-3 text-slate-500 dark:text-slate-400 hover:bg-slate-200/50 dark:hover:bg-slate-700/50 transition-colors scale-95 active:scale-100 transition-transform font-headline font-bold tracking-tight uppercase text-xs" href="#">
+<span class="material-symbols-outlined" data-icon="group">group</span>
+                Student Management
+            </a>
+<a class="flex items-center gap-3 p-3 bg-white dark:bg-slate-800 text-[#1A56DB] shadow-sm rounded-lg font-bold scale-95 active:scale-100 transition-transform font-headline font-bold tracking-tight uppercase text-xs" href="#">
+<span class="material-symbols-outlined" data-icon="assignment_turned_in">assignment_turned_in</span>
+                Task Management
+            </a>
+</nav>
+<div class="mt-auto pt-6 border-t border-outline-variant/10 flex flex-col gap-2">
+<a class="flex items-center gap-3 p-3 text-slate-500 dark:text-slate-400 hover:bg-slate-200/50 dark:hover:bg-slate-700/50 transition-colors font-headline font-bold tracking-tight uppercase text-xs" href="#">
+<span class="material-symbols-outlined" data-icon="settings">settings</span>
+                Settings
+            </a>
+<a class="flex items-center gap-3 p-3 text-slate-500 dark:text-slate-400 hover:bg-slate-200/50 dark:hover:bg-slate-700/50 transition-colors font-headline font-bold tracking-tight uppercase text-xs" href="#">
+<span class="material-symbols-outlined" data-icon="help">help</span>
+                Support
+            </a>
+<div class="flex items-center gap-3 mt-4 p-2 bg-surface-container-high rounded-xl">
+<img alt="Admin User" class="w-8 h-8 rounded-full bg-primary-container" data-alt="professional headshot of an academic administrator in a modern office setting, soft corporate lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCSD7MKoTjl2vpw5VDb4bN3AwMJJCvg-zyq6D4xSVO00vsHo53pEHzm9umvQfuM2BDrpiKuZYDJTfuNTFm7KRn1ctEUzKvbJRsIgfrjv9YlgEaDNeolIwpML0vBB1ktPQGrjvFTwgAg56z5X0Jxto0BRFrKqpiWC63TZ_Q7ve7eTSxyOhFjxT5ZXlx-NLbcUk9qonh44bBNr2VFj1Vlhu7gVnUebyFITP3FMzaE3g2dgVrGgVImUrirRH5v8C8bt9y4MfscawNfqTg"/>
+<div class="overflow-hidden">
+<p class="text-xs font-bold truncate">Admin User</p>
+<p class="text-[10px] text-on-surface-variant truncate">Institutional Admin</p>
+</div>
+</div>
+</div>
+</aside>
+<!-- Main Canvas -->
+<main class="ml-72 min-h-screen relative">
+<!-- TopAppBar -->
+<header class="fixed top-0 right-0 left-72 h-16 z-40 bg-white/80 dark:bg-slate-900/80 backdrop-blur-md flex items-center justify-between px-8 w-full shadow-[0px_12px_32px_rgba(25,28,29,0.04)]">
+<div class="flex items-center gap-4 flex-1">
+<div class="relative w-96">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-on-surface-variant text-sm" data-icon="search">search</span>
+<input class="w-full bg-surface-container-highest border-none rounded-lg py-2 pl-10 pr-4 text-sm focus:ring-2 focus:ring-primary/20 transition-all" placeholder="Search tasks or students..." type="text"/>
+</div>
+</div>
+<div class="flex items-center gap-6">
+<div class="flex items-center gap-3">
+<button class="p-2 text-on-surface-variant hover:bg-surface-container transition-colors rounded-full relative">
+<span class="material-symbols-outlined" data-icon="notifications">notifications</span>
+<span class="absolute top-2 right-2 w-2 h-2 bg-error rounded-full"></span>
+</button>
+<button class="p-2 text-on-surface-variant hover:bg-surface-container transition-colors rounded-full">
+<span class="material-symbols-outlined" data-icon="apps">apps</span>
+</button>
+</div>
+<button class="btn-primary-gradient text-white px-5 py-2 rounded-xl text-sm font-semibold flex items-center gap-2 shadow-lg shadow-primary/20 transition-all hover:scale-[1.02] active:scale-100">
+<span class="material-symbols-outlined text-sm" data-icon="add">add</span>
+                    Create New Task
+                </button>
+</div>
+</header>
+<!-- Content Area -->
+<div class="pt-24 px-8 pb-12">
+<!-- Breadcrumbs & Heading -->
+<div class="mb-8">
+<div class="flex items-center gap-2 text-xs text-on-surface-variant font-medium mb-2 uppercase tracking-widest">
+<span>Academic</span>
+<span class="material-symbols-outlined text-[10px]" data-icon="chevron_right">chevron_right</span>
+<span class="text-primary font-bold">Task Management</span>
+</div>
+<h1 class="text-3xl font-extrabold font-headline tracking-tight text-on-surface">Curriculum &amp; Assignments</h1>
+</div>
+<!-- Dashboard Grid (Bento Style) -->
+<div class="grid grid-cols-12 gap-6">
+<!-- Summary Card -->
+<div class="col-span-12 lg:col-span-4 bg-surface-container-lowest rounded-full p-8 flex flex-col justify-between shadow-sm border-none">
+<div>
+<p class="text-on-surface-variant text-sm font-semibold mb-6 flex items-center gap-2">
+<span class="material-symbols-outlined text-primary" data-icon="pending_actions">pending_actions</span>
+                            Active Assignments
+                        </p>
+<div class="flex items-end gap-3 mb-2">
+<span class="text-5xl font-black font-headline">42</span>
+<span class="text-primary font-bold text-sm mb-2">+12% from last week</span>
+</div>
+</div>
+<div class="mt-8 space-y-3">
+<div class="h-2 w-full bg-surface-container-highest rounded-full overflow-hidden">
+<div class="h-full bg-primary w-3/4 rounded-full"></div>
+</div>
+<div class="flex justify-between text-xs font-bold text-on-surface-variant uppercase tracking-tighter">
+<span>75% Completed</span>
+<span>14 Pending</span>
+</div>
+</div>
+</div>
+<!-- Recent Activity (Asymmetric) -->
+<div class="col-span-12 lg:col-span-8 bg-surface-container-lowest rounded-full p-8 shadow-sm border-none">
+<div class="flex justify-between items-center mb-6">
+<h3 class="font-headline font-bold text-lg">Task Submission Flow</h3>
+<div class="flex gap-2">
+<button class="text-xs font-bold text-primary px-3 py-1 bg-primary-fixed/30 rounded-full">Week</button>
+<button class="text-xs font-bold text-on-surface-variant px-3 py-1 hover:bg-surface-container rounded-full transition-colors">Month</button>
+</div>
+</div>
+<div class="h-48 flex items-end justify-between gap-4 px-4">
+<div class="w-full bg-surface-container-high rounded-t-lg relative group h-[60%]">
+<div class="absolute inset-0 bg-primary opacity-20 group-hover:opacity-40 transition-opacity rounded-t-lg"></div>
+<div class="absolute -bottom-6 left-1/2 -translate-x-1/2 text-[10px] font-bold text-on-surface-variant">MON</div>
+</div>
+<div class="w-full bg-surface-container-high rounded-t-lg relative group h-[85%]">
+<div class="absolute inset-0 bg-primary opacity-20 group-hover:opacity-40 transition-opacity rounded-t-lg"></div>
+<div class="absolute -bottom-6 left-1/2 -translate-x-1/2 text-[10px] font-bold text-on-surface-variant">TUE</div>
+</div>
+<div class="w-full bg-surface-container-high rounded-t-lg relative group h-[45%]">
+<div class="absolute inset-0 bg-primary opacity-20 group-hover:opacity-40 transition-opacity rounded-t-lg"></div>
+<div class="absolute -bottom-6 left-1/2 -translate-x-1/2 text-[10px] font-bold text-on-surface-variant">WED</div>
+</div>
+<div class="w-full bg-surface-container-high rounded-t-lg relative group h-[95%]">
+<div class="absolute inset-x-0 bottom-0 bg-primary rounded-t-lg h-full opacity-40"></div>
+<div class="absolute -bottom-6 left-1/2 -translate-x-1/2 text-[10px] font-bold text-primary">THU</div>
+</div>
+<div class="w-full bg-surface-container-high rounded-t-lg relative group h-[70%]">
+<div class="absolute inset-0 bg-primary opacity-20 group-hover:opacity-40 transition-opacity rounded-t-lg"></div>
+<div class="absolute -bottom-6 left-1/2 -translate-x-1/2 text-[10px] font-bold text-on-surface-variant">FRI</div>
+</div>
+<div class="w-full bg-surface-container-high rounded-t-lg relative group h-[30%]">
+<div class="absolute inset-0 bg-primary opacity-20 group-hover:opacity-40 transition-opacity rounded-t-lg"></div>
+<div class="absolute -bottom-6 left-1/2 -translate-x-1/2 text-[10px] font-bold text-on-surface-variant">SAT</div>
+</div>
+</div>
+</div>
+<!-- Main Task List Container -->
+<div class="col-span-12 mt-4">
+<div class="flex justify-between items-center mb-6">
+<div class="flex items-center gap-4">
+<h2 class="text-xl font-headline font-extrabold">Active Assignments</h2>
+<div class="flex bg-surface-container-high p-1 rounded-lg">
+<button class="px-4 py-1 text-xs font-bold bg-white rounded-md shadow-sm">All Tasks</button>
+<button class="px-4 py-1 text-xs font-bold text-on-surface-variant hover:text-on-surface">Homework</button>
+<button class="px-4 py-1 text-xs font-bold text-on-surface-variant hover:text-on-surface">Exams</button>
+</div>
+</div>
+<button class="text-sm font-bold text-primary flex items-center gap-1 hover:underline">
+                            View All History
+                            <span class="material-symbols-outlined text-sm" data-icon="arrow_forward">arrow_forward</span>
+</button>
+</div>
+<!-- Data Table -->
+<div class="bg-surface-container-lowest rounded-full shadow-sm overflow-hidden border-none">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="bg-surface-container-low">
+<th class="px-8 py-4 font-label text-[10px] font-bold uppercase tracking-wider text-on-surface-variant">Task Details</th>
+<th class="px-6 py-4 font-label text-[10px] font-bold uppercase tracking-wider text-on-surface-variant">Assigned To</th>
+<th class="px-6 py-4 font-label text-[10px] font-bold uppercase tracking-wider text-on-surface-variant">Due Date</th>
+<th class="px-6 py-4 font-label text-[10px] font-bold uppercase tracking-wider text-on-surface-variant">Status</th>
+<th class="px-6 py-4 font-label text-[10px] font-bold uppercase tracking-wider text-on-surface-variant">Priority</th>
+<th class="px-8 py-4 font-label text-[10px] font-bold uppercase tracking-wider text-on-surface-variant text-right">Actions</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-surface-container-high">
+<!-- Row 1 -->
+<tr class="group hover:bg-primary-fixed/30 transition-colors">
+<td class="px-8 py-5">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 bg-surface-container-highest rounded-xl flex items-center justify-center">
+<span class="material-symbols-outlined text-primary" data-icon="auto_stories">auto_stories</span>
+</div>
+<div>
+<p class="font-bold text-sm">Advanced Calculus: Module 4</p>
+<p class="text-xs text-on-surface-variant">Mathematics • Homework</p>
+</div>
+</div>
+</td>
+<td class="px-6 py-5">
+<div class="flex items-center gap-2">
+<img class="w-6 h-6 rounded-full bg-secondary-container" data-alt="close-up portrait of a male student with glasses and a friendly expression, academic library background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC5DEJDt0UY33TysSMw-79xy_rpBJMaN0MMUt6Hq4i28npXRJyQyw9wX6YPFYU3-nWECIiqIoOPBDxMEcG5APYLmTlkWdT_ynkGg2j9vNK_YuXJsqHV68ueXFn8ZNN0zo1nEfLEWKmi-pYXHtekBzR3bPk0lEicR1xuV46PgNjt8BlZ_j4Y_VYknrgmH1EjkLimdIXwZ71YipXwH3Pl1fkZC4uK-27O1Utm3Z8Fv6MB1Cvyp8nX6NKf1QC0EVyCPJUD5_69vgm5S_0"/>
+<span class="text-sm font-medium">Julian Steiner</span>
+</div>
+</td>
+<td class="px-6 py-5 text-sm font-medium">Oct 24, 2023</td>
+<td class="px-6 py-5">
+<span class="px-3 py-1 rounded-full text-[10px] font-bold bg-primary-fixed text-on-primary-fixed uppercase tracking-tighter">Completed</span>
+</td>
+<td class="px-6 py-5">
+<div class="flex gap-1">
+<span class="w-2 h-2 rounded-full bg-error"></span>
+<span class="w-2 h-2 rounded-full bg-error"></span>
+<span class="w-2 h-2 rounded-full bg-error"></span>
+</div>
+</td>
+<td class="px-8 py-5 text-right">
+<button class="p-2 hover:bg-white rounded-lg transition-colors">
+<span class="material-symbols-outlined text-on-surface-variant" data-icon="more_vert">more_vert</span>
+</button>
+</td>
+</tr>
+<!-- Row 2 -->
+<tr class="group hover:bg-primary-fixed/30 transition-colors">
+<td class="px-8 py-5">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 bg-surface-container-highest rounded-xl flex items-center justify-center">
+<span class="material-symbols-outlined text-primary" data-icon="science">science</span>
+</div>
+<div>
+<p class="font-bold text-sm">Molecular Structures Lab</p>
+<p class="text-xs text-on-surface-variant">Chemistry • Lab Report</p>
+</div>
+</div>
+</td>
+<td class="px-6 py-5">
+<div class="flex items-center gap-2">
+<img class="w-6 h-6 rounded-full bg-secondary-container" data-alt="candid shot of a young female student writing in a notebook, focused expression, classroom setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAxhAj_kfbouTPddTF1tnCwvFPJvHXnDfaS53WZ94Vm_YEnC-ATILgVlRLGN-7_yq6Dg5GTOHdvvPASwWiGgzLuyvIzyMbS3sGiMw6E8rN_3IQhe0U12jzhzFJvQrqw_IOGVysREnNbHQZnA_INs9Hzak8FMj4CknMisRQpha_OV_F3vJ47a6PiSDDc_xkrx9ErwdgUDkLPoNPzKzXxEB27kitY53EMIQeqOW6ay3ucuctoQjOHso7ob2xLdcrVEW2F77ESb6CjdLM"/>
+<span class="text-sm font-medium">Elena Morales</span>
+</div>
+</td>
+<td class="px-6 py-5 text-sm font-medium">Oct 26, 2023</td>
+<td class="px-6 py-5">
+<span class="px-3 py-1 rounded-full text-[10px] font-bold bg-tertiary-fixed text-on-tertiary-fixed uppercase tracking-tighter">Pending</span>
+</td>
+<td class="px-6 py-5">
+<div class="flex gap-1">
+<span class="w-2 h-2 rounded-full bg-outline"></span>
+<span class="w-2 h-2 rounded-full bg-outline"></span>
+<span class="w-2 h-2 rounded-full bg-error"></span>
+</div>
+</td>
+<td class="px-8 py-5 text-right">
+<button class="p-2 hover:bg-white rounded-lg transition-colors">
+<span class="material-symbols-outlined text-on-surface-variant" data-icon="more_vert">more_vert</span>
+</button>
+</td>
+</tr>
+<!-- Row 3 -->
+<tr class="group hover:bg-primary-fixed/30 transition-colors">
+<td class="px-8 py-5">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 bg-surface-container-highest rounded-xl flex items-center justify-center">
+<span class="material-symbols-outlined text-primary" data-icon="history_edu">history_edu</span>
+</div>
+<div>
+<p class="font-bold text-sm">Renaissance Art Essay</p>
+<p class="text-xs text-on-surface-variant">Art History • Essay</p>
+</div>
+</div>
+</td>
+<td class="px-6 py-5">
+<div class="flex items-center gap-2">
+<img class="w-6 h-6 rounded-full bg-secondary-container" data-alt="profile of a male student with headphones, working on a laptop in a brightly lit common area" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDcT5NUxSshlOMz59dR5RA8iW1K-7diRTt-pwY8lrwzAp1ileNHluDYwjyyagObqUCiber3Yz2j9yzQWtNQPtC8U7n7WpZ2Jgw6A1-ereNP5NCinW8IZsiFClEj3IoicxscKfdcfLvz_GQva51atTl8-3vgDl_vU2ne-kWL5xfRgCRvZcgZLxfAzr-NSd1KCbqxdg00cH0ncqXz5HBcGoowzQ9Obz0FgQVR9pGW5RKUOfSCspULeN7mH9vG2oIHhsOdtkaymk1xE98"/>
+<span class="text-sm font-medium">Liam Wright</span>
+</div>
+</td>
+<td class="px-6 py-5 text-sm font-medium">Oct 27, 2023</td>
+<td class="px-6 py-5">
+<span class="px-3 py-1 rounded-full text-[10px] font-bold bg-tertiary-fixed text-on-tertiary-fixed uppercase tracking-tighter">Pending</span>
+</td>
+<td class="px-6 py-5">
+<div class="flex gap-1">
+<span class="w-2 h-2 rounded-full bg-outline"></span>
+<span class="w-2 h-2 rounded-full bg-error"></span>
+<span class="w-2 h-2 rounded-full bg-error"></span>
+</div>
+</td>
+<td class="px-8 py-5 text-right">
+<button class="p-2 hover:bg-white rounded-lg transition-colors">
+<span class="material-symbols-outlined text-on-surface-variant" data-icon="more_vert">more_vert</span>
+</button>
+</td>
+</tr>
+<!-- Row 4 -->
+<tr class="group hover:bg-primary-fixed/30 transition-colors">
+<td class="px-8 py-5">
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 bg-surface-container-highest rounded-xl flex items-center justify-center">
+<span class="material-symbols-outlined text-primary" data-icon="language">language</span>
+</div>
+<div>
+<p class="font-bold text-sm">Spanish Conjugation Drill</p>
+<p class="text-xs text-on-surface-variant">Linguistics • Practice</p>
+</div>
+</div>
+</td>
+<td class="px-6 py-5">
+<div class="flex items-center gap-2">
+<img class="w-6 h-6 rounded-full bg-secondary-container" data-alt="portrait of a cheerful female student wearing a denim jacket, outdoor campus background with trees" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDvwyWOzm4PxW_F7YgPCfN3cZlarKT0Mi7pPK06J7kLuHRC5wZpHsBKQZGSYA-aAseTsSRpHm2Ik_u3UJo3dt_BqOEsrMWFEFDKBfUWzJ5qSJDS1nVUv8qecJ-li8POJ6D8jckNkXtLLsyCAzJ-4MBxkXIQB0Ll4sv7Ua-gadt5I5e90j9QlYbA3Dyaex_qi39D1fvz87F37W3iRPAOwf8DnbYj_KrrnaRVfRY8_ozdtKGulmPZeWf1UwuJPeFFmv1E9nsQz5a4LcQ"/>
+<span class="text-sm font-medium">Sophia Chen</span>
+</div>
+</td>
+<td class="px-6 py-5 text-sm font-medium">Oct 22, 2023</td>
+<td class="px-6 py-5">
+<span class="px-3 py-1 rounded-full text-[10px] font-bold bg-primary-fixed text-on-primary-fixed uppercase tracking-tighter">Completed</span>
+</td>
+<td class="px-6 py-5">
+<div class="flex gap-1">
+<span class="w-2 h-2 rounded-full bg-outline"></span>
+<span class="w-2 h-2 rounded-full bg-outline"></span>
+<span class="w-2 h-2 rounded-full bg-outline"></span>
+</div>
+</td>
+<td class="px-8 py-5 text-right">
+<button class="p-2 hover:bg-white rounded-lg transition-colors">
+<span class="material-symbols-outlined text-on-surface-variant" data-icon="more_vert">more_vert</span>
+</button>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<!-- Right Sidebar Insights (Asymmetric) -->
+<div class="col-span-12 lg:col-span-4 mt-6">
+<div class="bg-primary-container p-8 rounded-full text-on-primary-container h-full flex flex-col justify-between">
+<div>
+<h3 class="font-headline font-extrabold text-xl mb-2">Architect's Tips</h3>
+<p class="text-sm opacity-80 leading-relaxed mb-6">Based on submission trends, Wednesday mornings have the highest activity. Consider scheduling critical quizzes for Thursday morning.</p>
+<div class="bg-white/10 p-4 rounded-xl backdrop-blur-sm">
+<div class="flex justify-between items-center mb-2">
+<span class="text-xs font-bold uppercase tracking-wider">Upcoming Deadline</span>
+<span class="text-[10px] bg-error px-2 py-0.5 rounded-full">High Priority</span>
+</div>
+<p class="text-sm font-bold">Physics Final Project</p>
+<p class="text-[10px] opacity-70">14 Students yet to start</p>
+</div>
+</div>
+<button class="mt-8 w-full bg-white text-primary font-bold py-3 rounded-xl text-sm transition-all hover:bg-surface-bright active:scale-95">
+                            Sync to Google Classroom
+                        </button>
+</div>
+</div>
+<div class="col-span-12 lg:col-span-8 mt-6">
+<div class="bg-surface-container p-8 rounded-full h-full">
+<div class="flex justify-between items-center mb-6">
+<h3 class="font-headline font-bold text-lg">Top Performing Students</h3>
+<button class="text-xs font-bold text-primary">View Full Leaderboard</button>
+</div>
+<div class="flex gap-6 overflow-x-auto pb-2 scrollbar-hide">
+<div class="flex-shrink-0 flex flex-col items-center gap-2">
+<div class="relative">
+<img class="w-16 h-16 rounded-full border-4 border-white shadow-md" data-alt="close up of a confident female student in a white shirt, soft studio lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBGFMWVrO2xPr06vcjQsiEI6LoaNh0n8FithGAasAzIO29SNJQwuBLq9otWX62hHZTnW9XhEXSCoP5m9s6T2h2q3oVG81RFpwjIN3KybB4EhzehKC84n7EA245eihtUoaj8AMuFRTgLTe0eWt9-i6Bb90GlmIgckzymuLbiNsMFgGuxDmXmOUCFkQTB_Ueu0sdNYpv1dV76HOX_rqWouS6RnsEmlrCITfGuFYYwRw3KKtf-M8SxVPwev1gvpgPNV9bPzR6a5OzgRDM"/>
+<span class="absolute -bottom-1 -right-1 bg-primary text-white text-[8px] font-bold p-1 rounded-full">1st</span>
+</div>
+<p class="text-[10px] font-bold">Anna J.</p>
+</div>
+<div class="flex-shrink-0 flex flex-col items-center gap-2 opacity-60">
+<div class="relative">
+<img class="w-16 h-16 rounded-full border-4 border-white shadow-md" data-alt="close up of a student with curly hair smiling, warm outdoor lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAH9-KO0Sls1IW_jX-shzi_h3UfUcBfSJp3PlnRsmhIiH7XO8K1zhLf0o7e_19UF2wPgvW57W5or_XFJ6hHadVuZzOS9f2AS50Pp1lppwCkacx5tQOwsRlSnZXIJeaLULT5jLJEBnCAbimB65LDzw5Y-3riSDFXobSIG1ke9PAnmdefPKcSKYLd9rX6hSEnA-UISBpYdpmJnYgfHRqb34i-myl1-5odNJLxDNjE4zI_0iwndJYEAyQUVKPBqPfytPXXow6u_2Zsi0I"/>
+<span class="absolute -bottom-1 -right-1 bg-surface-variant text-on-surface text-[8px] font-bold p-1 rounded-full">2nd</span>
+</div>
+<p class="text-[10px] font-bold">Ben K.</p>
+</div>
+<div class="flex-shrink-0 flex flex-col items-center gap-2 opacity-60">
+<div class="relative">
+<img class="w-16 h-16 rounded-full border-4 border-white shadow-md" data-alt="close up of a student wearing a yellow sweater, bright indoor lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAN0Ca5zTgVGVMtxB9s4QwVM08CvMLihpuiBHyB_HZXEqVOninQpg01tdKBA6O2EKjGVt0VREf9EYMCaUCDphuHPi4TBr8KUxswvw6yASsKV4VkJX-YHzlekoRsmSwjYQbpU2FhJBxSQMpgAyVau3PQ8qG55aaeUv7KClr0jy9W5unJvtrwLonXhJV-w7h0n2ckR3_-oxeRtDO73_g_txBw82yxAp8CLUsqELHaD5s7ccVTHRGx8CPMeD7cXwjl-afOCOiJTIcJMpE"/>
+<span class="absolute -bottom-1 -right-1 bg-surface-variant text-on-surface text-[8px] font-bold p-1 rounded-full">3rd</span>
+</div>
+<p class="text-[10px] font-bold">Clara D.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+</body></html>

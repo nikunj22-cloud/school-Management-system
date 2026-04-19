@@ -1,0 +1,86 @@
+@import "tailwindcss";
+@config "../tailwind.config.js";
+@layer base {
+  .material-symbols-outlined {
+    font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+  }
+}
+
+@layer utilities {
+  .primary-gradient {
+    background: linear-gradient(135deg, #b60043 0%, #db275a 100%);
+  }
+  .dark .primary-gradient {
+    background: linear-gradient(135deg, #ffb2bc 0%, #ffdad6 100%);
+  }
+  .architectural-glass {
+    background: rgba(255, 255, 255, 0.8);
+    backdrop-filter: blur(16px);
+  }
+  .dark .architectural-glass {
+    background: rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(16px);
+  }
+  .animate-fade-in-up {
+    animation: fadeInUp 0.6s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    opacity: 0;
+  }
+  .animate-delay-100 { animation-delay: 100ms; }
+  .animate-delay-200 { animation-delay: 200ms; }
+  .animate-delay-300 { animation-delay: 300ms; }
+  .animate-delay-400 { animation-delay: 400ms; }
+  .animate-spring-in {
+    animation: springIn 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275) forwards;
+  }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes springIn {
+  0% {
+    opacity: 0;
+    transform: scale(0.9) translateY(10px);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+/* Base body styles */
+@layer base {
+  body {
+    @apply antialiased text-on-surface bg-surface-container transition-colors duration-500 ease-in-out;
+  }
+  
+  /* Apply subtle color transition everywhere to make dark mode toggle smooth */
+  *, *::before, *::after {
+    @apply transition-colors duration-300;
+  }
+}
+
+/* Custom Gradients */
+
+/* Spinner override if any component still uses it */
+.spinner {
+  display: inline-block;
+  width: 1rem;
+  height: 1rem;
+  border: 2px solid rgba(255, 255, 255, 0.4);
+  border-top-color: #fff;
+  border-radius: 50%;
+  animation: spinner 0.8s linear infinite;
+  vertical-align: middle;
+}
+@keyframes spinner {
+  to { transform: rotate(360deg); }
+}

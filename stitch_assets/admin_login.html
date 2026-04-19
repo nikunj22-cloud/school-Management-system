@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Login - Academic Architect</title>
+<link href="https://fonts.googleapis.com/css2?family=Arimo:wght@400;500;700&amp;family=Dm+Sans:wght@400;500;700&amp;family=Inter:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">tailwind.config = {darkMode: "class", theme: {extend: {colors: {"surface-bright": "#fff8f7", "primary-fixed": "#ffd9dd", "on-secondary": "#ffffff", "on-secondary-fixed": "#400012", "on-primary-fixed-variant": "#910034", "error-container": "#ffdad6", "surface-container": "#ffe9ea", "surface-tint": "#bd0146", "on-primary-container": "#fff9f9", surface: "#fff8f7", error: "#ba1a1a", "on-tertiary-fixed": "#002113", outline: "#8f6f72", "on-surface": "#271719", "secondary-container": "#fe8397", "outline-variant": "#e3bdc1", "tertiary-fixed": "#74fbba", "inverse-on-surface": "#ffeced", "primary-container": "#db275a", "on-error-container": "#93000a", "surface-container-highest": "#f9dcde", "surface-container-high": "#ffe1e3", "on-error": "#ffffff", "tertiary-container": "#008457", "surface-container-lowest": "#ffffff", "tertiary-fixed-dim": "#55dea0", secondary: "#a13b4f", "surface-dim": "#f0d3d5", "on-surface-variant": "#5a4043", "on-tertiary": "#ffffff", "on-tertiary-fixed-variant": "#005234", "inverse-surface": "#3e2c2e", "inverse-primary": "#ffb2bc", "on-tertiary-container": "#edfff1", "on-primary-fixed": "#400012", primary: "#b60043", tertiary: "#006844", "primary-fixed-dim": "#ffb2bc", "secondary-fixed": "#ffd9dd", "on-secondary-fixed-variant": "#822339", "surface-variant": "#f9dcde", "on-background": "#271719", "on-primary": "#ffffff", "on-secondary-container": "#751930", "secondary-fixed-dim": "#ffb2bc", "surface-container-low": "#fff0f1", background: "#fff8f7"}, borderRadius: {DEFAULT: "0.125rem", lg: "0.25rem", xl: "0.5rem", full: "0.75rem"}, fontFamily: {headline: ["Arimo"], body: ["Dm Sans"], label: ["Inter"], display: "Arimo"}}}};</script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .primary-gradient {
+            background: linear-gradient(135deg, #003fb1 0%, #1a56db 100%);
+        }
+        .architectural-glass {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(16px);
+        }
+    </style>
+</head>
+<body class="bg-surface-bright font-body text-on-surface min-h-screen flex items-center justify-center p-6 overflow-hidden">
+<!-- Decorative Background Elements -->
+<div class="fixed inset-0 z-0">
+<div class="absolute top-[-10%] left-[-10%] w-[40%] h-[40%] rounded-full bg-primary-fixed opacity-20 blur-[120px]"></div>
+<div class="absolute bottom-[-10%] right-[-10%] w-[40%] h-[40%] rounded-full bg-tertiary-fixed opacity-20 blur-[120px]"></div>
+</div>
+<main class="relative z-10 w-full max-w-6xl grid grid-cols-1 lg:grid-cols-12 gap-0 overflow-hidden shadow-[0px_12px_32px_rgba(25,28,29,0.04)] rounded-xl">
+<!-- Left Side: Editorial/Brand Section -->
+<div class="hidden lg:flex lg:col-span-7 primary-gradient p-16 flex-col justify-between relative overflow-hidden">
+<div class="relative z-10">
+<div class="flex items-center gap-3 mb-12">
+<div class="w-10 h-10 bg-white rounded-lg flex items-center justify-center">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">architecture</span>
+</div>
+<span class="font-headline font-black text-2xl text-white tracking-tighter">Academic Architect</span>
+</div>
+<h1 class="font-headline text-5xl font-extrabold text-white leading-tight tracking-tight mb-6">
+                    Design the Future of <br/>Institutional Excellence.
+                </h1>
+<p class="text-on-primary-container text-lg max-w-md font-body leading-relaxed">
+                    A premium management suite designed for clarity, authority, and architectural precision in academic administration.
+                </p>
+</div>
+<div class="relative z-10 flex items-center gap-4">
+<div class="flex -space-x-3">
+<img alt="" class="w-10 h-10 rounded-full border-2 border-white object-cover" data-alt="close-up portrait of a professional woman with a confident expression in a bright modern office setting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBK1NnZwvFn1hP1hOAXIW8o981zDsEgSr2CVT7mANNmYG7kncgwK6S6dufIivf9D0aoXt_ZZvF3-eDSGPbxQzLKCrrtbX_EFBqzR9-IjWgIvHgzACmepTeQLyLLdCqwdASQfMcQRl68ZDsXGo3hCHtpJ1s6Dozx6V37At3dPt_05ovVQdK7V4wBeZ9g77igQBAnaKJlMGwL4f0RlgAxul8B9U_ScpGd9M-Q6epLNTZGOeKyOXa2_no2wFZU7WaBRNALFblhb3-CFCE"/>
+<img alt="" class="w-10 h-10 rounded-full border-2 border-white object-cover" data-alt="portrait of a male educator in a library environment with soft lighting and books in background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD5swfdqlzkUi6RqcaKt40lEw2OsMv3Y12zA7hkDnH4PUpGk1YCoJ6tA4JNC7i3CeQIa8QmkhS6ExsU3V0k6XIPgyTx1JszyCNpJ0w-j4T-wnu2DBR6l30-G5LYGKtMraBbv4-vFGQFq9HAnNxdPDdaCpA-XkPbqc2hQktgK2WpcKStIs8XleNDBTB6pC2EBbfVh69uv-yE_StF-ig-8n69_nKx3NUSqc9E5iYX554gn9zCM261oDODzdUomJe6yYUusENN5s0f8bY"/>
+<img alt="" class="w-10 h-10 rounded-full border-2 border-white object-cover" data-alt="professional male administrator smiling in a minimalist contemporary workspace" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCSe2I9Q4SId46dMcf0ndKv4i4U7fqlukNUiD6AWqm-jQG85JqbO8UgslJqEsVW1-trp39rR7RSXXEBPrC1arkRIz3zVGj4_FVgun2_EYDYpSd4Lco0LCaqI9oHbdaJLzToni745tFD-mNBq7A8FXEXM9DoFlz_IXXwFCW-dP4z2zuDe8WbRSdmVpiQk1Egkmsf-qbj72iWQXVD2e8-2omiCzoqxXSR3syl4fP05QloXOxv6k9oM4e9WoJSnSd8UtbAujFh84EoV3w"/>
+</div>
+<span class="text-white text-sm font-medium">Trusted by over 500+ institutions worldwide</span>
+</div>
+<!-- Background Texture for Left Side -->
+<div class="absolute inset-0 opacity-10 pointer-events-none">
+<img alt="" class="w-full h-full object-cover" data-alt="high-angle architectural blueprint patterns with clean geometric lines and soft white ink on a dark blue background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDYRGT9Ir3Z-qMjkf3Hjwi9ak9Uuo_0V8k3wVPsu5sNkyxHeHUB-GeiwZGGIZwVp0oONM_us6LMR0ny45toFZygS3wWGLPOTay2TLxYrjeXdze6XM9bR6wekEOhsR_bjQpXTu8bSEul9M9gUKuicU-eY5qfwWAzi7ETniahZbmJ0XpJojnE9Df593gVm3QEPPeBkLKLdDXvBT9_iff0IofaESNK3bPbZbKEO8P7E0f0S48TEbY5vQkDF9GUvy5VOdu_dU1u0IDo_pM"/>
+</div>
+</div>
+<!-- Right Side: Login Content Section -->
+<div class="col-span-1 lg:col-span-5 bg-surface-container-lowest p-8 md:p-16 flex flex-col justify-center">
+<div class="max-w-md mx-auto w-full">
+<div class="mb-10">
+<h2 class="font-headline text-3xl font-bold text-on-surface tracking-tight mb-2">Welcome Back</h2>
+<p class="text-on-surface-variant font-body text-sm">Please enter your administrative credentials to continue to the dashboard.</p>
+</div>
+<form class="space-y-6">
+<!-- Email Field -->
+<div class="space-y-2">
+<label class="font-label text-xs font-bold uppercase tracking-widest text-on-surface-variant" for="email">Email Address</label>
+<div class="relative group">
+<div class="absolute inset-y-0 left-0 pl-4 flex items-center pointer-events-none">
+<span class="material-symbols-outlined text-outline text-lg">mail</span>
+</div>
+<input class="w-full bg-surface-container-highest border-none rounded-lg py-4 pl-12 pr-4 text-on-surface font-body text-sm focus:ring-0 focus:bg-surface-container-high transition-colors" id="email" name="email" placeholder="admin@architect.edu" required="" type="email"/>
+<div class="absolute bottom-0 left-0 h-0.5 w-0 bg-primary transition-all duration-300 group-focus-within:w-full"></div>
+</div>
+</div>
+<!-- Password Field -->
+<div class="space-y-2">
+<div class="flex justify-between items-center">
+<label class="font-label text-xs font-bold uppercase tracking-widest text-on-surface-variant" for="password">Password</label>
+<a class="text-primary text-xs font-semibold hover:underline" href="#">Forgot password?</a>
+</div>
+<div class="relative group">
+<div class="absolute inset-y-0 left-0 pl-4 flex items-center pointer-events-none">
+<span class="material-symbols-outlined text-outline text-lg">lock</span>
+</div>
+<input class="w-full bg-surface-container-highest border-none rounded-lg py-4 pl-12 pr-4 text-on-surface font-body text-sm focus:ring-0 focus:bg-surface-container-high transition-colors" id="password" name="password" placeholder="••••••••" required="" type="password"/>
+<div class="absolute bottom-0 left-0 h-0.5 w-0 bg-primary transition-all duration-300 group-focus-within:w-full"></div>
+</div>
+</div>
+<!-- Options -->
+<div class="flex items-center">
+<input class="w-4 h-4 rounded border-outline-variant text-primary focus:ring-primary-fixed bg-surface-container-highest" id="remember" type="checkbox"/>
+<label class="ml-2 text-sm text-on-surface-variant" for="remember">Keep me logged in for 30 days</label>
+</div>
+<!-- Submit Button -->
+<button class="w-full primary-gradient text-white py-4 rounded-xl font-headline font-bold text-base shadow-lg shadow-primary/20 hover:scale-[1.01] active:scale-95 transition-all flex items-center justify-center gap-2" type="submit">
+                        Sign In to Dashboard
+                        <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</button>
+</form>
+<!-- Support Link -->
+<div class="mt-12 text-center">
+<p class="text-on-surface-variant text-sm font-body">
+                        Need assistance? <a class="text-primary font-bold hover:underline" href="#">Contact Support</a>
+</p>
+</div>
+<!-- Footer Tonal Text -->
+<div class="mt-8 pt-8 border-t border-surface-container flex justify-between items-center">
+<span class="text-[10px] font-label font-bold uppercase tracking-tighter text-outline">v2.4.0 Stable</span>
+<div class="flex gap-4">
+<a class="text-[10px] font-label font-bold uppercase tracking-tighter text-outline hover:text-primary transition-colors" href="#">Privacy Policy</a>
+<a class="text-[10px] font-label font-bold uppercase tracking-tighter text-outline hover:text-primary transition-colors" href="#">Terms</a>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Contextual Toast Notification (Pre-rendered for UI state demonstration) -->
+<div class="fixed bottom-8 right-8 z-50 flex items-center gap-4 architectural-glass p-4 rounded-xl border border-white/20 shadow-2xl animate-fade-in">
+<div class="w-10 h-10 rounded-lg bg-tertiary-fixed flex items-center justify-center">
+<span class="material-symbols-outlined text-on-tertiary-fixed" style="font-variation-settings: 'FILL' 1;">security</span>
+</div>
+<div>
+<p class="text-sm font-bold text-on-surface leading-none mb-1">Secure Login</p>
+<p class="text-xs text-on-surface-variant">Your session will be encrypted.</p>
+</div>
+</div>
+</body></html>
