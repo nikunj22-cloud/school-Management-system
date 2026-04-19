@@ -51,7 +51,7 @@ const Login = () => {
     if (!forgotUser.trim()) { setError('Please enter your username.'); return; }
     setLoading(true);
     try {
-      const res = await axios.get(`http://localhost:5000/api/auth/security-question/${forgotUser.trim()}`);
+      const res = await axios.get(`https://school-management-system-az7r.onrender.com/api/auth/security-question/${forgotUser.trim()}`);
       setFetchedQuestion(res.data.securityQuestion);
       setMode('forgot-step2');
     } catch (err) {
@@ -74,7 +74,7 @@ const Login = () => {
     if (newPassword.length < 6) { setError('Password must be at least 6 characters.'); return; }
     setLoading(true);
     try {
-      const res = await axios.post('http://localhost:5000/api/auth/forgot-password', {
+      const res = await axios.post('https://school-management-system-az7r.onrender.com/api/auth/forgot-password', {
         username: forgotUser,
         securityAnswer,
         newPassword
@@ -94,7 +94,7 @@ const Login = () => {
     if (resetNewPass.length < 6) { setError('Password must be at least 6 characters.'); return; }
     setLoading(true);
     try {
-      const res = await axios.post('http://localhost:5000/api/auth/reset-password', {
+      const res = await axios.post('https://school-management-system-az7r.onrender.com/api/auth/reset-password', {
         username: resetUsername,
         newPassword: resetNewPass,
         resetKey

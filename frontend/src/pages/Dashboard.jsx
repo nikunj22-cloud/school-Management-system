@@ -29,9 +29,9 @@ const Dashboard = () => {
     const init = async () => {
       try {
         const [resStudents, resTasks, resSec] = await Promise.all([
-          axios.get('http://localhost:5000/api/students'),
-          axios.get('http://localhost:5000/api/tasks'),
-          axios.get('http://localhost:5000/api/auth/security-status')
+          axios.get('https://school-management-system-az7r.onrender.com/api/students'),
+          axios.get('https://school-management-system-az7r.onrender.com/api/tasks'),
+          axios.get('https://school-management-system-az7r.onrender.com/api/auth/security-status')
         ]);
         setStudents(resStudents.data);
         setTaskCount(resTasks.data.length);
@@ -52,12 +52,12 @@ const Dashboard = () => {
     if (secForm.answer.trim() !== secForm.confirmAnswer.trim()) { setSecMsg({ type: 'error', text: 'Answers do not match.' }); return; }
     setSecLoading(true);
     try {
-      await axios.post('http://localhost:5000/api/auth/security-setup', {
+      await axios.post('https://school-management-system-az7r.onrender.com/api/auth/security-setup', {
         securityQuestion: secForm.question,
         securityAnswer: secForm.answer
       });
       setSecMsg({ type: 'success', text: '✅ Security question saved successfully!' });
-      const res = await axios.get('http://localhost:5000/api/auth/security-status');
+      const res = await axios.get('https://school-management-system-az7r.onrender.com/api/auth/security-status');
       setSecStatus(res.data);
       setTimeout(() => { setShowSecModal(false); setSecMsg({ type: '', text: '' }); }, 1800);
     } catch (err) {

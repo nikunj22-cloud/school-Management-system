@@ -11,14 +11,14 @@ const Tasks = () => {
 
   const fetchTasks = async () => {
     try {
-      const res = await axios.get('http://localhost:5000/api/tasks');
+      const res = await axios.get('https://school-management-system-az7r.onrender.com/api/tasks');
       setTasks(res.data);
     } catch (err) { console.error(err); }
   };
 
   const fetchStudents = async () => {
     try {
-      const res = await axios.get('http://localhost:5000/api/students');
+      const res = await axios.get('https://school-management-system-az7r.onrender.com/api/students');
       setStudents(res.data);
     } catch (err) { console.error(err); }
   };
@@ -34,7 +34,7 @@ const Tasks = () => {
   const handleSubmit = async (e) => {
     e.preventDefault();
     try {
-      await axios.post('http://localhost:5000/api/tasks', formData);
+      await axios.post('https://school-management-system-az7r.onrender.com/api/tasks', formData);
       closeModal();
       fetchTasks();
     } catch (err) { console.error(err); }
@@ -48,7 +48,7 @@ const Tasks = () => {
   const toggleStatus = async (id, current) => {
     const newStatus = current === 'Pending' ? 'Completed' : 'Pending';
     try {
-      await axios.put(`http://localhost:5000/api/tasks/${id}/status`, { status: newStatus });
+      await axios.put(`https://school-management-system-az7r.onrender.com/api/tasks/${id}/status`, { status: newStatus });
       fetchTasks();
     } catch (err) { console.error(err); }
   };
@@ -56,7 +56,7 @@ const Tasks = () => {
   const deleteTask = async (id) => {
     if (!window.confirm('Delete this task?')) return;
     try {
-      await axios.delete(`http://localhost:5000/api/tasks/${id}`);
+      await axios.delete(`https://school-management-system-az7r.onrender.com/api/tasks/${id}`);
       fetchTasks();
     } catch (err) { console.error(err); }
   };
